@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laundry Service</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{overflow:hidden;}
+    nav{
+      width:100%;
+      height:10vh;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:0 50px;
+      background:#ffffff;
+      box-shadow:0 2px 8px rgba(0,0,0,0.05);
+    }
+    .logo{font-size:22px;font-weight:600;color:#333;}
+    .nav-links a{
+      margin:0 15px;
+      text-decoration:none;
+      color:#555;
+      font-size:15px;
+    }
+    .username{
+      background:#e3f2fd;
+      padding:8px 18px;
+      border-radius:20px;
+      color:#2196f3;
+      font-size:14px;
+    }
+    .hero{
+      width:100%;
+      height:90vh;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 80px;
+    }
+    .left{
+      width:50%;
+    }
+    .left h1{
+      font-size:48px;
+      color:#333;
+      line-height:1.3;
+    }
+    .left span{
+      color:#2196f3;
+    }
+    .left p{
+      margin:20px 0;
+      color:#777;
+      font-size:14px;
+      max-width:450px;
+    }
+    .btn{
+      padding:12px 28px;
+      border:none;
+      border-radius:8px;
+      background:#2196f3;
+      color:#fff;
+      cursor:pointer;
+    }
+    .right{
+      width:45%;
+    }
+    .right img{
+      width:100%;
+    }
+    @media(max-width:768px){
+      .hero{flex-direction:column;text-align:center;height:90vh;padding:20px;}
+      .left,.right{width:100%;}
+      .left h1{font-size:32px;}
+      nav{padding:0 20px;}
+      .nav-links{display:none;}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <img src="https://upskill.tutedude.com/course/assets/svg/logo.svg" alt="Logo">
+  </div>
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">About Us</a>
+    <a href="#">Contact Us</a>
+  </div>
+  <div class="username">Baldev Saini</div>
+</nav>
+
+<section class="hero">
+  <div class="left">
+    <h1>Revitalize Your <br> Clothes with Expert <br><span>Laundry Services!</span></h1>
+    <p>From premium dry cleaning to swift wash and fold, we deliver care and convenience. Schedule a pickup and rediscover the freshness of your clothes today!</p>
+    <button class="btn">Book a service today!</button>
+  </div>
+  <div class="right">
+    <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="Laundry Image">
+  </div>
+</section>
+
+</body>
+</html>
